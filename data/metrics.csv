@@ -1,0 +1,9 @@
+metric_id,definition,formula,unit,basis
+subscribers_btrc,"Mobile subscriptions per operator as reported by BTRC (biometrically verified connection active at least once in preceding 90 days); subscriptions, not unique people. Market total is entity 'Market total' on this same metric.",as published,mn subscribers,BTRC_90d_active
+total_revenue,"Operator total revenue for the period (all revenue lines, not service revenue only).",as published,BDT mn,operator_reported_total_revenue
+arpu_annual,Operator-published annual ARPU. Definition is each operator's own; never rank across operators or mix with service_arpu.,as published,BDT/month,operator_annual_arpu_own_definition
+service_arpu,Operator-published quarterly Service ARPU. Definition is each operator's own (e.g. Robi: service revenue over 90-day average active base); never mix with arpu_annual.,as published,BDT/month,operator_service_arpu_own_definition
+subscribers_company_reported,"Subscriber/customer base as reported by the operator itself, on its own definition. Differs from BTRC count; VEON's Banglalink 'mobile customers' is not comparable to BTRC active subscriptions.",as published,mn subscribers,company_own_definition
+ebitda,"Operator EBITDA for the period, as published.",as published,BDT mn,operator_reported
+npat,"Operator net profit after tax for the period, as published.",as published,BDT mn,operator_reported
+data_subscribers_company,Data/internet subscribers as reported by the operator itself.,as published,mn subscribers,company_own_definition

@@ -1,0 +1,20 @@
+source_id,publisher,citation,url,published_on,tier
+SRC-001,The Daily Star (quoting BTRC),BTRC via The Daily Star (mobile-internet-users-grow-2021-2957756); Teletalk reported as 'about 67 lakh',https://www.thedailystar.net/business/telecom/news/mobile-internet-users-grow-2021-2957756,,T2
+SRC-002,The Daily Star (quoting BTRC),BTRC via The Daily Star 28 Jan 2024 (teletalk-falls-further-behind...3529716); GP reported as 'more than 7.93 crore' (79.3 is a floor); Teletalk derived (6.46 end-2023 + 0.23 lost in 2023); total not published as one figure,https://www.thedailystar.net/business/economy/news/teletalk-falls-further-behind-amid-overall-rise-subscriber-base-3529716,2024-01-28,T2
+SRC-003,MediaBangladesh.net (compiling BTRC figures),BTRC figures compiled by MediaBangladesh.net (mobile-operators-in-bangladesh-by-subscribers),https://www.mediabangladesh.net/mobile-operators-in-bangladesh-by-subscribers/,,T2
+SRC-004,The Daily Star (quoting BTRC),BTRC via The Daily Star 2 Mar 2025 (number-mobile-subscribers-drops-3838256); operator figures rounded to 0.1 crore in source,https://www.thedailystar.net/business/news/number-mobile-subscribers-drops-3838256,2025-03-02,T2
+SRC-005,The Financial Express (quoting BTRC),BTRC via The Financial Express (gp-loses-085m-subscribers-in-dec...1770401001) — Nov 2025 values reported alongside Dec 2025,https://today.thefinancialexpress.com.bd/stock-corporate/gp-loses-085m-subscribers-in-dec-amid-sim-limits-service-issues-1770401001,,T2
+SRC-006,The Financial Express (quoting BTRC),BTRC via The Financial Express (gp-loses-085m-subscribers-in-dec...1770401001),https://today.thefinancialexpress.com.bd/stock-corporate/gp-loses-085m-subscribers-in-dec-amid-sim-limits-service-issues-1770401001,,T2
+SRC-007,MediaBangladesh.net (compiling BTRC figures),BTRC figures compiled by MediaBangladesh.net; corroborated by Ittefaq,https://www.mediabangladesh.net/mobile-operators-in-bangladesh-by-subscribers/,,T2
+SRC-008,DigiBangla Tech (BTRC figures presented in Parliament),"BTRC figures presented in Parliament, via DigiBangla Tech (digibanglatech.news/195919); exact counts: GP 87160924, Robi 59233065, Banglalink 38072067, Teletalk 6925490, total 191391546",https://digibanglatech.news/195919,,T2
+SRC-009,Grameenphone,"Grameenphone Annual Report 2024, Directors' Report (backoffice.grameenphone.com)",,,T2
+SRC-010,Grameenphone,Revenue: GP statements via StockAnalysis.com (DSE:GP) and EBL Securities note; ARPU and subscribers: GP Annual Report 2025 as cited by AnalystBro (analystbro.net/markets/bd/research/gp-analysis),,,T2
+SRC-011,Grameenphone,"Grameenphone Q3 2026 press release (grameenphone.com, 26/27 Oct 2026)",,,T2
+SRC-012,Robi Axiata,Robi Integrated Annual Report 2024; FY2024 press release via The Financial Express,,,T2
+SRC-013,Robi Axiata,Robi FY2025 press release via The Daily Star / The Business Standard (19 Feb 2026); Q4'25 Service ARPU from Robi Q3 2026 presentation,,,T2
+SRC-014,Robi Axiata,"Robi Q3'26 press release (robi.com.bd, 28 Oct 2026); Service ARPU from Robi Q3 2026 Performance presentation",,,T2
+SRC-015,VEON,"VEON Integrated Annual Report 2025, Bangladesh section (comparative figure)",,,T2
+SRC-016,VEON,"VEON Integrated Annual Report 2025, Bangladesh section (veon.com); subscribers are VEON's own customer measure, not BTRC",,,T2
+SRC-017,VEON,Telecompaper report of VEON Q4 2025 results; revenue reported as 'BDT 14 billion' (approximate),,,T2
+SRC-018,Robi Axiata,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation,,,T2
+SRC-019,Robi Axiata,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation; Q4 2025 revenue exact from Robi FY2025 press release,,,T2

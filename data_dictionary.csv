@@ -1,0 +1,19 @@
+File,Field,Definition,Source
+subscribers_by_operator.csv,period,Snapshot month (e.g. Dec 2025),BTRC via named press reports
+subscribers_by_operator.csv,grameenphone_mn / robi_axiata_mn / banglalink_mn / teletalk_mn,"90-day-active verified connections, millions (subscriptions, not unique people)",BTRC
+subscribers_by_operator.csv,total_mn,"Published market total, millions; blank Dec 2022 (never published as one figure)",BTRC
+subscribers_by_operator.csv,source,Publisher + report for that row; caveats (floor/derived/rounding),—
+operator_financials.csv,operator / period,"Operator; FY = calendar year, Q = calendar quarter",Operator results
+operator_financials.csv,total_revenue_bdt_mn,"Total revenue, BDT million (not service revenue)",Annual reports / press releases / VEON
+operator_financials.csv,arpu_bdt_per_month + arpu_measure,"Published ARPU or Service ARPU, BDT/month; measure label must travel with the value; blank = not published",Operator
+operator_financials.csv,subscribers_mn_company_reported,"Operator's own base definition; differs from BTRC (largest gap: Banglalink VEON 34.4 vs BTRC 37.52, Dec 2025)",Operator / VEON
+operator_financials.csv,ebitda_bdt_mn / npat_bdt_mn,"EBITDA / net profit after tax, BDT million; blank = not in collected sources",Operator / VEON
+operator_financials.csv,data_subscribers_mn,"Data/internet subscribers, millions, company-reported; blank = not published",Operator
+operator_financials.csv,source,Publisher + document for that row,—
+computed,Share %,Operator subscribers / BTRC published total × 100,MarketIQ
+computed,Net additions / share change (bps),Snapshot-to-snapshot change; bps = percentage points × 100,MarketIQ
+computed,Revenue share % (3-op),"Operator revenue / combined GP+Robi+Banglalink revenue × 100 (Teletalk excluded, no financials)",MarketIQ
+computed,Rev−sub share gap (pp),"Revenue share (3-op) − subscriber share on same 3-op base, Dec of FY",MarketIQ
+computed,Revenue/subscriber/month proxy (BDT),Total revenue / average BTRC subscribers (two-snapshot mean) / months. NOT service ARPU,MarketIQ
+computed,EBITDA / NPAT margin %,"EBITDA or NPAT / total revenue × 100, only where published",MarketIQ
+computed,Data penetration %,"Data subscribers / company-reported base × 100, only where published",MarketIQ

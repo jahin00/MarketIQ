@@ -1,0 +1,4 @@
+event_id,date_label,event,operators_affected,source,verification_status,note
+EVT-001,Dec 2025,"BTRC limits on SIMs per person tightened (15 to 10 per NID); reports link the Dec 2025 subscriber fall to deactivations",All,"The Financial Express and The Daily Star reporting BTRC data, as recorded in data/collected_data.md",verified_in_local_evidence,"Context as reported by both outlets; MarketIQ asserts no causal magnitude"
+EVT-002,Sep 2025,"5G launch by Grameenphone and Robi (external review claim)",Grameenphone; Robi Axiata,"External AI review 2026-12-14; not in data/collected_data.md",unverified_do_not_publish,"Archive a primary source before any use in app, deck or claims"
+EVT-003,Jan 2026,"700 MHz spectrum auction developments (external review claim)",All,"External AI review 2026-12-14; not in data/collected_data.md",unverified_do_not_publish,"Archive a primary source before any use in app, deck or claims"

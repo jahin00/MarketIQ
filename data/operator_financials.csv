@@ -1,0 +1,14 @@
+operator,period,total_revenue_bdt_mn,arpu_bdt_per_month,arpu_measure,subscribers_mn_company_reported,source,ebitda_bdt_mn,npat_bdt_mn,data_subscribers_mn
+Grameenphone,FY2024,158447,155.0,ARPU (annual),84.3,"Grameenphone Annual Report 2024, Directors' Report (backoffice.grameenphone.com)",,36309,
+Grameenphone,FY2025,158057,151.0,ARPU (annual),83.9,Revenue: GP statements via StockAnalysis.com (DSE:GP) and EBL Securities note; ARPU and subscribers: GP Annual Report 2025 as cited by AnalystBro (analystbro.net/markets/bd/research/gp-analysis),,29577,
+Grameenphone,Q3 2026,40170,151.0,Service ARPU,86.8,"Grameenphone Q3 2026 press release (grameenphone.com, 26/27 Oct 2026)",,7500,53.3
+Robi Axiata,FY2024,99502,137.0,ARPU (annual),56.7,Robi Integrated Annual Report 2024; FY2024 press release via The Financial Express,,7028,42.6
+Robi Axiata,FY2025,99922,,ARPU not published for FY2025 (Q4 2025 Service ARPU = 150),57.4,Robi FY2025 press release via The Daily Star / The Business Standard (19 Feb 2026); Q4'25 Service ARPU from Robi Q3 2026 presentation,,9371,44.5
+Robi Axiata,Q3 2026,26867,152.0,Service ARPU,59.2,"Robi Q3'26 press release (robi.com.bd, 28 Oct 2026); Service ARPU from Robi Q3 2026 Performance presentation",14197,2513,46.8
+Banglalink (VEON),FY2024,59700,,,,"VEON Integrated Annual Report 2025, Bangladesh section (comparative figure)",20700,,
+Banglalink (VEON),FY2025,55900,,ARPU not published,34.4,"VEON Integrated Annual Report 2025, Bangladesh section (veon.com); subscribers are VEON's own customer measure, not BTRC",27500,,
+Banglalink (VEON),Q4 2025,14000,,ARPU not published,,Telecompaper report of VEON Q4 2025 results; revenue reported as 'BDT 14 billion' (approximate),,,
+Robi Axiata,Q3 2025,25100,146.0,Service ARPU,57.5,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation,,,
+Robi Axiata,Q4 2025,25849,150.0,Service ARPU,57.4,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation; Q4 2025 revenue exact from Robi FY2025 press release,,,
+Robi Axiata,Q1 2026,25300,147.0,Service ARPU,57.4,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation,,,
+Robi Axiata,Q2 2026,27100,156.0,Service ARPU,58.6,Robi Q3 2026 Performance presentation quarterly series (robi.com.bd); revenue rounded to BDT 0.1 bn in presentation,,,

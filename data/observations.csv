@@ -1,0 +1,86 @@
+obs_id,entity,metric_id,period_label,as_of,period_start,value,value_lo,value_hi,unit,value_type,raw_text,derivation,source_id,tier,retrieved_on,evidence_file,supersedes_obs_id,note
+OBS-0001,Grameenphone,subscribers_btrc,Dec 2021,2021-12-31,,83.4,83.35,83.45,mn subscribers,published,8.34 crore,,SRC-001,T2,2026-11-30,data/collected_data.md,,
+OBS-0002,Robi Axiata,subscribers_btrc,Dec 2021,2021-12-31,,53.6,53.55,53.65,mn subscribers,published,5.36 crore,,SRC-001,T2,2026-11-30,data/collected_data.md,,
+OBS-0003,Banglalink,subscribers_btrc,Dec 2021,2021-12-31,,37.2,37.15,37.25,mn subscribers,published,3.72 crore,,SRC-001,T2,2026-11-30,data/collected_data.md,,
+OBS-0004,Teletalk,subscribers_btrc,Dec 2021,2021-12-31,,6.7,6.65,6.75,mn subscribers,rounded,about 67 lakh,,SRC-001,T3,2026-11-30,data/collected_data.md,,Reported as 'about 67 lakh'; bounds are half the printed lakh unit and do not capture the vagueness of 'about'.
+OBS-0005,Market total,subscribers_btrc,Dec 2021,2021-12-31,,181,180.95,181.05,mn subscribers,published,18.10 crore,,SRC-001,T2,2026-11-30,data/collected_data.md,,
+OBS-0006,Grameenphone,subscribers_btrc,Dec 2022,2022-12-31,,79.3,79.3,79.4,mn subscribers,floor,more than 7.93 crore,,SRC-002,T3,2026-11-30,data/collected_data.md,,"Floor only: source says 'more than 7.93 crore'; no exact figure found. hi is value+0.1 by convention, not a published upper bound."
+OBS-0007,Robi Axiata,subscribers_btrc,Dec 2022,2022-12-31,,54.4,54.35,54.45,mn subscribers,published,5.44 crore,,SRC-002,T2,2026-11-30,data/collected_data.md,,
+OBS-0008,Banglalink,subscribers_btrc,Dec 2022,2022-12-31,,39.8,39.75,39.85,mn subscribers,published,3.98 crore,,SRC-002,T2,2026-11-30,data/collected_data.md,,
+OBS-0009,Teletalk,subscribers_btrc,Dec 2022,2022-12-31,,6.69,6.635,6.745,mn subscribers,derived,,"6.46 mn (end-2023, published) + 0.23 mn lost during 2023 (Daily Star) = 6.69 mn",SRC-002,T4,2026-11-30,data/collected_data.md,,"Derived, not directly published; treat as approximate."
+OBS-0010,Grameenphone,subscribers_btrc,Dec 2023,2023-12-31,,82.2,82.195,82.205,mn subscribers,published,82.20 mn,,SRC-003,T2,2026-11-30,data/collected_data.md,,
+OBS-0011,Robi Axiata,subscribers_btrc,Dec 2023,2023-12-31,,58.67,58.665,58.675,mn subscribers,published,58.67 mn,,SRC-003,T2,2026-11-30,data/collected_data.md,,
+OBS-0012,Banglalink,subscribers_btrc,Dec 2023,2023-12-31,,43.48,43.475,43.485,mn subscribers,published,43.48 mn,,SRC-003,T2,2026-11-30,data/collected_data.md,,
+OBS-0013,Teletalk,subscribers_btrc,Dec 2023,2023-12-31,,6.46,6.455,6.465,mn subscribers,published,6.46 mn,,SRC-003,T2,2026-11-30,data/collected_data.md,,
+OBS-0014,Market total,subscribers_btrc,Dec 2023,2023-12-31,,190.81,190.805,190.815,mn subscribers,published,190.81 mn,,SRC-003,T2,2026-11-30,data/collected_data.md,,
+OBS-0015,Grameenphone,subscribers_btrc,Dec 2024,2024-12-31,,84.5,84,85,mn subscribers,rounded,8.45 crore,,SRC-004,T3,2026-11-30,data/collected_data.md,,
+OBS-0016,Robi Axiata,subscribers_btrc,Dec 2024,2024-12-31,,57.1,56.6,57.6,mn subscribers,rounded,5.71 crore,,SRC-004,T3,2026-11-30,data/collected_data.md,,
+OBS-0017,Banglalink,subscribers_btrc,Dec 2024,2024-12-31,,39.7,39.2,40.2,mn subscribers,rounded,3.97 crore,,SRC-004,T3,2026-11-30,data/collected_data.md,,
+OBS-0018,Teletalk,subscribers_btrc,Dec 2024,2024-12-31,,6.56,6.555,6.565,mn subscribers,published,65.6 lakh,,SRC-004,T2,2026-11-30,data/collected_data.md,,
+OBS-0019,Market total,subscribers_btrc,Dec 2024,2024-12-31,,187.5,187.45,187.55,mn subscribers,published,18.75 crore,,SRC-004,T2,2026-11-30,data/collected_data.md,,"Operator figures sum to 187.86 mn; 0.36 mn gap is source rounding (known discrepancy, see validate.py)."
+OBS-0020,Grameenphone,subscribers_btrc,Nov 2025,2025-11-30,,85.01,85.005,85.015,mn subscribers,published,85.01 mn,,SRC-005,T2,2026-11-30,data/collected_data.md,,
+OBS-0021,Robi Axiata,subscribers_btrc,Nov 2025,2025-11-30,,57.57,57.565,57.575,mn subscribers,published,57.57 mn,,SRC-005,T2,2026-11-30,data/collected_data.md,,
+OBS-0022,Banglalink,subscribers_btrc,Nov 2025,2025-11-30,,37.7,37.695,37.705,mn subscribers,published,37.70 mn,,SRC-005,T2,2026-11-30,data/collected_data.md,,
+OBS-0023,Teletalk,subscribers_btrc,Nov 2025,2025-11-30,,6.78,6.775,6.785,mn subscribers,published,6.78 mn,,SRC-005,T2,2026-11-30,data/collected_data.md,,
+OBS-0024,Market total,subscribers_btrc,Nov 2025,2025-11-30,,187.06,187.055,187.065,mn subscribers,published,187.06 mn,,SRC-005,T2,2026-11-30,data/collected_data.md,,
+OBS-0025,Grameenphone,subscribers_btrc,Dec 2025,2025-12-31,,84.16,84.155,84.165,mn subscribers,published,84.16 mn,,SRC-006,T2,2026-11-30,data/collected_data.md,,
+OBS-0026,Robi Axiata,subscribers_btrc,Dec 2025,2025-12-31,,57.4,57.395,57.405,mn subscribers,published,57.40 mn,,SRC-006,T2,2026-11-30,data/collected_data.md,,
+OBS-0027,Banglalink,subscribers_btrc,Dec 2025,2025-12-31,,37.52,37.515,37.525,mn subscribers,published,37.52 mn,,SRC-006,T2,2026-11-30,data/collected_data.md,,
+OBS-0028,Teletalk,subscribers_btrc,Dec 2025,2025-12-31,,6.8,6.795,6.805,mn subscribers,published,6.80 mn,,SRC-006,T2,2026-11-30,data/collected_data.md,,
+OBS-0029,Market total,subscribers_btrc,Dec 2025,2025-12-31,,185.89,185.885,185.895,mn subscribers,published,185.89 mn,,SRC-006,T2,2026-11-30,data/collected_data.md,,
+OBS-0030,Grameenphone,subscribers_btrc,Jun 2026,2026-06-30,,86.59,86.585,86.595,mn subscribers,published,86.59 mn,,SRC-007,T2,2026-11-30,data/collected_data.md,,
+OBS-0031,Robi Axiata,subscribers_btrc,Jun 2026,2026-06-30,,58.57,58.565,58.575,mn subscribers,published,58.57 mn,,SRC-007,T2,2026-11-30,data/collected_data.md,,
+OBS-0032,Banglalink,subscribers_btrc,Jun 2026,2026-06-30,,37.86,37.855,37.865,mn subscribers,published,37.86 mn,,SRC-007,T2,2026-11-30,data/collected_data.md,,
+OBS-0033,Teletalk,subscribers_btrc,Jun 2026,2026-06-30,,6.8,6.795,6.805,mn subscribers,published,6.80 mn,,SRC-007,T2,2026-11-30,data/collected_data.md,,
+OBS-0034,Market total,subscribers_btrc,Jun 2026,2026-06-30,,189.83,189.825,189.835,mn subscribers,published,189.83 mn,,SRC-007,T2,2026-11-30,data/collected_data.md,,
+OBS-0035,Grameenphone,subscribers_btrc,Sep 2026,2026-09-30,,87.16,87.155,87.165,mn subscribers,published,"87,160,924 subscribers",,SRC-008,T2,2026-11-30,data/collected_data.md,,
+OBS-0036,Robi Axiata,subscribers_btrc,Sep 2026,2026-09-30,,59.23,59.225,59.235,mn subscribers,published,"59,233,065 subscribers",,SRC-008,T2,2026-11-30,data/collected_data.md,,
+OBS-0037,Banglalink,subscribers_btrc,Sep 2026,2026-09-30,,38.07,38.065,38.075,mn subscribers,published,"38,072,067 subscribers",,SRC-008,T2,2026-11-30,data/collected_data.md,,
+OBS-0038,Teletalk,subscribers_btrc,Sep 2026,2026-09-30,,6.93,6.925,6.935,mn subscribers,published,"6,925,490 subscribers",,SRC-008,T2,2026-11-30,data/collected_data.md,,
+OBS-0039,Market total,subscribers_btrc,Sep 2026,2026-09-30,,191.39,191.385,191.395,mn subscribers,published,"191,391,546 subscribers",,SRC-008,T2,2026-11-30,data/collected_data.md,,
+OBS-0040,Grameenphone,total_revenue,FY2024,2024-12-31,2024-01-01,158447,158446.5,158447.5,BDT mn,published,158447 BDT mn,,SRC-009,T2,2026-11-30,data/collected_data.md,,
+OBS-0041,Grameenphone,subscribers_company_reported,FY2024,2024-12-31,2024-01-01,84.3,84.25,84.35,mn subscribers,published,84.3 mn subscribers,,SRC-009,T2,2026-11-30,data/collected_data.md,,
+OBS-0042,Grameenphone,npat,FY2024,2024-12-31,2024-01-01,36309,36308.5,36309.5,BDT mn,published,36309 BDT mn,,SRC-009,T2,2026-11-30,data/collected_data.md,,
+OBS-0043,Grameenphone,arpu_annual,FY2024,2024-12-31,2024-01-01,155,154.5,155.5,BDT/month,published,155.0 BDT/month,,SRC-009,T2,2026-11-30,data/collected_data.md,,Published measure: ARPU (annual).
+OBS-0044,Grameenphone,total_revenue,FY2025,2025-12-31,2025-01-01,158057,158056.5,158057.5,BDT mn,published,158057 BDT mn,,SRC-010,T2,2026-11-30,data/collected_data.md,,
+OBS-0045,Grameenphone,subscribers_company_reported,FY2025,2025-12-31,2025-01-01,83.9,83.85,83.95,mn subscribers,published,83.9 mn subscribers,,SRC-010,T2,2026-11-30,data/collected_data.md,,
+OBS-0046,Grameenphone,npat,FY2025,2025-12-31,2025-01-01,29577,29576.5,29577.5,BDT mn,published,29577 BDT mn,,SRC-010,T2,2026-11-30,data/collected_data.md,,
+OBS-0047,Grameenphone,arpu_annual,FY2025,2025-12-31,2025-01-01,151,150.5,151.5,BDT/month,published,151.0 BDT/month,,SRC-010,T2,2026-11-30,data/collected_data.md,,Published measure: ARPU (annual).
+OBS-0048,Grameenphone,total_revenue,Q3 2026,2026-09-30,2026-07-01,40170,40169.5,40170.5,BDT mn,published,40170 BDT mn,,SRC-011,T2,2026-11-30,data/collected_data.md,,
+OBS-0049,Grameenphone,subscribers_company_reported,Q3 2026,2026-09-30,2026-07-01,86.8,86.75,86.85,mn subscribers,published,86.8 mn subscribers,,SRC-011,T2,2026-11-30,data/collected_data.md,,
+OBS-0050,Grameenphone,npat,Q3 2026,2026-09-30,2026-07-01,7500,7450,7550,BDT mn,rounded,BDT 7.5 bn,,SRC-011,T3,2026-11-30,data/collected_data.md,,
+OBS-0051,Grameenphone,data_subscribers_company,Q3 2026,2026-09-30,2026-07-01,53.3,53.25,53.35,mn subscribers,published,53.3 mn subscribers,,SRC-011,T2,2026-11-30,data/collected_data.md,,
+OBS-0052,Grameenphone,service_arpu,Q3 2026,2026-09-30,2026-07-01,151,150.5,151.5,BDT/month,published,151.0 BDT/month,,SRC-011,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
+OBS-0053,Robi Axiata,total_revenue,FY2024,2024-12-31,2024-01-01,99502,99501.5,99502.5,BDT mn,published,99502 BDT mn,,SRC-012,T2,2026-11-30,data/collected_data.md,,
+OBS-0054,Robi Axiata,subscribers_company_reported,FY2024,2024-12-31,2024-01-01,56.7,56.65,56.75,mn subscribers,published,56.7 mn subscribers,,SRC-012,T2,2026-11-30,data/collected_data.md,,
+OBS-0055,Robi Axiata,npat,FY2024,2024-12-31,2024-01-01,7028,7027.5,7028.5,BDT mn,published,7028 BDT mn,,SRC-012,T2,2026-11-30,data/collected_data.md,,
+OBS-0056,Robi Axiata,data_subscribers_company,FY2024,2024-12-31,2024-01-01,42.6,42.55,42.65,mn subscribers,published,42.6 mn subscribers,,SRC-012,T2,2026-11-30,data/collected_data.md,,
+OBS-0057,Robi Axiata,arpu_annual,FY2024,2024-12-31,2024-01-01,137,136.5,137.5,BDT/month,published,137.0 BDT/month,,SRC-012,T2,2026-11-30,data/collected_data.md,,Published measure: ARPU (annual).
+OBS-0058,Robi Axiata,total_revenue,FY2025,2025-12-31,2025-01-01,99922,99921.5,99922.5,BDT mn,published,99922 BDT mn,,SRC-013,T2,2026-11-30,data/collected_data.md,,
+OBS-0059,Robi Axiata,subscribers_company_reported,FY2025,2025-12-31,2025-01-01,57.4,57.35,57.45,mn subscribers,published,57.4 mn subscribers,,SRC-013,T2,2026-11-30,data/collected_data.md,,
+OBS-0060,Robi Axiata,npat,FY2025,2025-12-31,2025-01-01,9371,9370.5,9371.5,BDT mn,published,9371 BDT mn,,SRC-013,T2,2026-11-30,data/collected_data.md,,
+OBS-0061,Robi Axiata,data_subscribers_company,FY2025,2025-12-31,2025-01-01,44.5,44.45,44.55,mn subscribers,published,44.5 mn subscribers,,SRC-013,T2,2026-11-30,data/collected_data.md,,
+OBS-0062,Robi Axiata,total_revenue,Q3 2026,2026-09-30,2026-07-01,26867,26866.5,26867.5,BDT mn,published,26867 BDT mn,,SRC-014,T2,2026-11-30,data/collected_data.md,,
+OBS-0063,Robi Axiata,subscribers_company_reported,Q3 2026,2026-09-30,2026-07-01,59.2,59.15,59.25,mn subscribers,published,59.2 mn subscribers,,SRC-014,T2,2026-11-30,data/collected_data.md,,
+OBS-0064,Robi Axiata,ebitda,Q3 2026,2026-09-30,2026-07-01,14197,14196.5,14197.5,BDT mn,published,14197 BDT mn,,SRC-014,T2,2026-11-30,data/collected_data.md,,
+OBS-0065,Robi Axiata,npat,Q3 2026,2026-09-30,2026-07-01,2513,2512.5,2513.5,BDT mn,published,2513 BDT mn,,SRC-014,T2,2026-11-30,data/collected_data.md,,
+OBS-0066,Robi Axiata,data_subscribers_company,Q3 2026,2026-09-30,2026-07-01,46.8,46.75,46.85,mn subscribers,published,46.8 mn subscribers,,SRC-014,T2,2026-11-30,data/collected_data.md,,
+OBS-0067,Robi Axiata,service_arpu,Q3 2026,2026-09-30,2026-07-01,152,151.5,152.5,BDT/month,published,152.0 BDT/month,,SRC-014,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
+OBS-0068,Banglalink,total_revenue,FY2024,2024-12-31,2024-01-01,59700,59650,59750,BDT mn,rounded,BDT 59.7 bn,,SRC-015,T3,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0069,Banglalink,ebitda,FY2024,2024-12-31,2024-01-01,20700,20650,20750,BDT mn,rounded,BDT 20.7 bn,,SRC-015,T3,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0070,Banglalink,total_revenue,FY2025,2025-12-31,2025-01-01,55900,55850,55950,BDT mn,rounded,BDT 55.9 bn,,SRC-016,T3,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0071,Banglalink,subscribers_company_reported,FY2025,2025-12-31,2025-01-01,34.4,34.35,34.45,mn subscribers,published,34.4 mn subscribers,,SRC-016,T2,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0072,Banglalink,ebitda,FY2025,2025-12-31,2025-01-01,27500,27450,27550,BDT mn,rounded,BDT 27.5 bn,,SRC-016,T3,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0073,Banglalink,total_revenue,Q4 2025,2025-12-31,2025-10-01,14000,13500,14500,BDT mn,rounded,BDT 14 billion (approximate),,SRC-017,T3,2026-11-30,data/collected_data.md,,Legacy operator label 'Banglalink (VEON)'.
+OBS-0074,Robi Axiata,total_revenue,Q3 2025,2025-09-30,2025-07-01,25100,25050,25150,BDT mn,rounded,BDT 25.1 bn (rounded in presentation),,SRC-018,T3,2026-11-30,data/collected_data.md,,
+OBS-0075,Robi Axiata,subscribers_company_reported,Q3 2025,2025-09-30,2025-07-01,57.5,57.45,57.55,mn subscribers,published,57.5 mn subscribers,,SRC-018,T2,2026-11-30,data/collected_data.md,,
+OBS-0076,Robi Axiata,service_arpu,Q3 2025,2025-09-30,2025-07-01,146,145.5,146.5,BDT/month,published,146.0 BDT/month,,SRC-018,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
+OBS-0077,Robi Axiata,total_revenue,Q4 2025,2025-12-31,2025-10-01,25849,25848.5,25849.5,BDT mn,published,25849 BDT mn,,SRC-019,T2,2026-11-30,data/collected_data.md,,
+OBS-0078,Robi Axiata,subscribers_company_reported,Q4 2025,2025-12-31,2025-10-01,57.4,57.35,57.45,mn subscribers,published,57.4 mn subscribers,,SRC-019,T2,2026-11-30,data/collected_data.md,,
+OBS-0079,Robi Axiata,service_arpu,Q4 2025,2025-12-31,2025-10-01,150,149.5,150.5,BDT/month,published,150.0 BDT/month,,SRC-019,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
+OBS-0080,Robi Axiata,total_revenue,Q1 2026,2026-03-31,2026-01-01,25300,25250,25350,BDT mn,rounded,BDT 25.3 bn (rounded in presentation),,SRC-018,T3,2026-11-30,data/collected_data.md,,
+OBS-0081,Robi Axiata,subscribers_company_reported,Q1 2026,2026-03-31,2026-01-01,57.4,57.35,57.45,mn subscribers,published,57.4 mn subscribers,,SRC-018,T2,2026-11-30,data/collected_data.md,,
+OBS-0082,Robi Axiata,service_arpu,Q1 2026,2026-03-31,2026-01-01,147,146.5,147.5,BDT/month,published,147.0 BDT/month,,SRC-018,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
+OBS-0083,Robi Axiata,total_revenue,Q2 2026,2026-06-30,2026-04-01,27100,27050,27150,BDT mn,rounded,BDT 27.1 bn (rounded in presentation),,SRC-018,T3,2026-11-30,data/collected_data.md,,
+OBS-0084,Robi Axiata,subscribers_company_reported,Q2 2026,2026-06-30,2026-04-01,58.6,58.55,58.65,mn subscribers,published,58.6 mn subscribers,,SRC-018,T2,2026-11-30,data/collected_data.md,,
+OBS-0085,Robi Axiata,service_arpu,Q2 2026,2026-06-30,2026-04-01,156,155.5,156.5,BDT/month,published,156.0 BDT/month,,SRC-018,T2,2026-11-30,data/collected_data.md,,Published measure: Service ARPU.
