@@ -1,0 +1,10 @@
+# MarketIQ runtime dependencies (minimum versions; audited 2026-12-14
+# against actual imports in app.py / analytics*.py / brief.py /
+# deck.py / file_ingest.py).
+streamlit>=1.37
+pandas>=2.0
+numpy>=1.26
+plotly>=5.22
+matplotlib>=3.8
+python-pptx>=0.6.21
+openpyxl>=3.1
