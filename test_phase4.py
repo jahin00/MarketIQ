@@ -66,10 +66,26 @@ class TestPackagingDocs(unittest.TestCase):
     def test_deck_charts_labelled_not_screenshots(self):
         shots = read("docs/SCREENSHOTS.md").lower()
         self.assertIn("not app screenshots", shots)
-        for name in ("share_hhi", "net_adds", "gap", "bridge", "arpu",
-                     "reconciliation"):
-            self.assertTrue(os.path.exists(
-                os.path.join(BASE, "docs", "charts", name + ".png")), name)
+        # Exported PNGs are binary artefacts and may be absent from a
+        # text-only snapshot (e.g. the GitHub repo); when the charts
+        # directory is present, every exported chart must be there.
+        charts_dir = os.path.join(BASE, "docs", "charts")
+        if os.path.isdir(charts_dir):
+            for name in ("share_hhi", "net_adds", "gap", "bridge", "arpu",
+                         "reconciliation"):
+                self.assertTrue(os.path.exists(
+                    os.path.join(charts_dir, name + ".png")), name)
+        # Either way, all six deck charts must actually render headless
+        # from the bundled observations to non-trivial PNGs.
+        import analytics2 as B
+        import deck
+        obs = B.load_observations()
+        self.assertEqual(len(deck.CHARTS), 6)
+        for name, fn in deck.CHARTS.items():
+            buf = fn(obs)
+            data = buf.getvalue()
+            self.assertTrue(data.startswith(b"\x89PNG"), name)
+            self.assertGreater(len(data), 5000, name)
 
 
 if __name__ == "__main__":
