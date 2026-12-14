@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments (created by Launch MarketIQ.bat / README steps)
+.venv/
+venv/
+
+# Local Streamlit state
+.streamlit/secrets.toml
+
+# Generated deck is reproducible from deck.py; keep the repo source-only.
+# (Remove this line if you want the built PPTX tracked.)
+marketiq_deck.pptx
+
+# Data is tracked on purpose: data/*.csv, CLAIMS.md and docs/charts/*.png
+# are the evidence base and must stay in the repository.
